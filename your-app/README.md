@@ -28,7 +28,7 @@ keyword-app（`your-app/keyword-app/` を書き換えた）。レベル1（→ 2
 
 ## 変えた場所
 | ファイル | 変えたこと | 理由 |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | your-app/keyword-app/data/family-recipe | .mdファイルとして新たに追加した | レシピアプリのレシピ(資料)を保存するため |
 | your-app/keyword-app/llm.py | 7,9行目を変更 | レシピアプリ用にLLMへの指示を変更した |
 | your-app/keyword-app/static/index.html| 6,14,15,21行目を変更 | 表示されるタイトルや入力例をレシピアプリ用に変更 |
