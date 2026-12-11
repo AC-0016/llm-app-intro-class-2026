@@ -6,6 +6,66 @@ const statusText = document.getElementById('status');
 const answerArea = document.getElementById('answer');
 const keywordsArea = document.getElementById('keywords');
 const sourcesList = document.getElementById('sources');
+const recipeListButton = document.getElementById('recipe-list-button');
+
+// レシピ一覧の表示欄を、見出しの下に用意する。
+const recipeSection = document.createElement('section');
+recipeSection.id = 'recipe-list-section';
+recipeSection.hidden = true;
+
+const recipeHeading = document.createElement('h2');
+recipeHeading.textContent = '登録済みのレシピ';
+
+const recipeStatus = document.createElement('p');
+recipeStatus.setAttribute('role', 'status');
+recipeStatus.hidden = true;
+
+const recipeList = document.createElement('ul');
+
+recipeSection.append(recipeHeading, recipeStatus, recipeList);
+recipeListButton.closest('header').after(recipeSection);
+recipeListButton.setAttribute('aria-controls', recipeSection.id);
+recipeListButton.setAttribute('aria-expanded', 'false');
+
+// 「レシピ一覧」ボタンを押すたびに、一覧を開くか閉じる。
+async function toggleRecipeList() {
+  if (!recipeSection.hidden) {
+    recipeSection.hidden = true;
+    recipeListButton.setAttribute('aria-expanded', 'false');
+    return;
+  }
+
+  recipeSection.hidden = false;
+  recipeListButton.setAttribute('aria-expanded', 'true');
+  recipeListButton.disabled = true;
+  recipeList.replaceChildren();
+  recipeStatus.hidden = false;
+  recipeStatus.textContent = 'レシピ一覧を読み込んでいます…';
+
+  try {
+    const response = await fetch('/api/sources');
+    if (!response.ok) {
+      throw new Error('レシピ一覧を取得できませんでした。');
+    }
+
+    const data = await response.json();
+    if (data.recipes.length === 0) {
+      recipeStatus.textContent = '登録済みのレシピはありません。';
+      return;
+    }
+
+    for (const recipe of data.recipes) {
+      const item = document.createElement('li');
+      item.textContent = recipe.name;
+      recipeList.appendChild(item);
+    }
+    recipeStatus.hidden = true;
+  } catch {
+    recipeStatus.textContent = 'レシピ一覧を取得できませんでした。閉じてから、もう一度開いてください。';
+  } finally {
+    recipeListButton.disabled = false;
+  }
+}
 
 // LLMに渡した資料を一覧で表示する。
 function showSources(sources) {
@@ -77,3 +137,4 @@ async function askQuestion(event) {
 }
 
 form.addEventListener('submit', askQuestion);
+recipeListButton.addEventListener('click', toggleRecipeList);

@@ -32,7 +32,13 @@ keyword-app（`your-app/keyword-app/` を書き換えた）。レベル1（→ 2
 | your-app/keyword-app/data/family-recipe | .mdファイルとして新たに追加した | レシピアプリのレシピ(資料)を保存するため |
 | your-app/keyword-app/llm.py | 7,9行目を変更 | レシピアプリ用にLLMへの指示を変更した |
 | your-app/keyword-app/static/index.html| 6,14,15,21行目を変更 | 表示されるタイトルや入力例をレシピアプリ用に変更 |
-|  |  |  |
+| session08/exercise/design.md | 評価用質問 | 評価用質問を記載した |
+| your-app/keyword-app/static/index.html | 14,15,16,17行目 | 資料にあるレシピを一覧表示するボタンを追加するため |
+| your-app/keyword-app/static/style.css | 5～12,21～32 | レシピ一覧ボタンのデザイン用に変更 |
+| your-app/keyword-app/static/main.py | 111～122 | 登録したレシピをブラウザに渡し、一覧ボタンで表示させるため |
+| your-app/keyword-app/static/app.js | 9～68 | 表示と閉じるの役割を兼ねた表示ボタンにするため |
+| --- | --- | --- |
+
 
 ## 評価と限界
 評価用質問10問の結果（第8回の evaluation.md と同じ形）。
@@ -58,3 +64,31 @@ keyword-app（`your-app/keyword-app/` を書き換えた）。レベル1（→ 2
 ・your-app/RWADME.mdの編集(session09から雛形をコピーし使い方の部分まで書き込んだ)
 ・dataに入力するレシピの内容の作成(実際に入力はしていない)
 
+2026年12月8日
+・資料作成完了
+・chatGPTに表形式になる.mdに書き換えてもらった
+
+2026年12月9日
+・your-app/keyword-app/dataのsession01.mdを削除
+・your-appkeyword-app//dataに新しくfamily-recipe.mdを追加
+・your-app/keyword-app/data/family-recipe.mdにレシピ資料を記載
+・python inti_db.pyで資料を保存した
+・your-app/static/index.htmlをレシピ用に変更
+
+2026年12月10日
+・your-app/README.mdに変更したファイル,変更した項目,変更した理由を記述
+
+第10回
+2026年12月11日
+・APIkeyを使用し問題なく動作することを確認→レベル1達成
+・session08/exercise/design.mdに評価用質問を記載
+・評価用質問を全て試し、期待通りの回答が出力されることを確認
+よってレベル2に移行する
+・画面に資料(family-recipe)に保存した料理を一覧で表示する機能を作成することを決定
+・your-app/keyword-app/static/index.htmlをレシピ一覧ボタン配置版に変更(14,15,16,17行目)
+・your-app/keyword-app/static/style.cssをレシピ一覧ボタン用フォントとサイズの設定
+・your-app/keyword-app/static/main.pyをレシピ一覧ボタン用に変更
+・your-app/keyword-app/static/app.jsをレシピ一覧表示可能に変更
+・your-app/README.mdに変更したファイル,変更した項目,変更した理由を記述
+登録した資料の一覧を表示可能にしたためレベル2到達
+よって次回レベル3に移行

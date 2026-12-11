@@ -108,6 +108,18 @@ def ask(request: Question):
     result['sources'] = found
     return result
 
+##レシピ一覧ボタン用に追加
+@app.get('/api/sources')
+def list_recipes():
+    """レシピ集の料理名をページ順で返す。"""
+    recipes = [
+        {'name': document['heading'], 'slide': document['slide']}
+        for document in documents
+        if document['source'] == 'family-recipe.md'
+    ]
+    recipes.sort(key=lambda recipe: recipe['slide'])
+    return {'recipes': recipes}
+
 
 # 画面（static/ のHTML・CSS・JavaScript）を配信する。APIの定義より後に書く。
 app.mount('/', StaticFiles(directory=BASE_DIR / 'static', html=True), name='static')
