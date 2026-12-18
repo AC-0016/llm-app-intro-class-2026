@@ -29,14 +29,15 @@ keyword-app（`your-app/keyword-app/` を書き換えた）。レベル1（→ 2
 ## 変えた場所
 | ファイル | 変えたこと | 理由 |
 | --- | --- | --- |
-| your-app/keyword-app/data/family-recipe | .mdファイルとして新たに追加した | レシピアプリのレシピ(資料)を保存するため |
-| your-app/keyword-app/llm.py | 7,9行目を変更 | レシピアプリ用にLLMへの指示を変更した |
-| your-app/keyword-app/static/index.html| 6,14,15,21行目を変更 | 表示されるタイトルや入力例をレシピアプリ用に変更 |
 | session08/exercise/design.md | 評価用質問 | 評価用質問を記載した |
+| session08/exercise/design.md | レベル3実装内容 | レベル3で実装する予定の機能について記載した |
+| your-app/keyword-app/data/family-recipe | .mdファイルとして新たに追加した | レシピアプリのレシピ(資料)を保存するため |
+| your-app/keyword-app/static/index.html | 6,14,15,21行目を変更 | 表示されるタイトルや入力例をレシピアプリ用に変更 |
 | your-app/keyword-app/static/index.html | 14,15,16,17行目 | 資料にあるレシピを一覧表示するボタンを追加するため |
 | your-app/keyword-app/static/style.css | 5～12,21～32 | レシピ一覧ボタンのデザイン用に変更 |
-| your-app/keyword-app/static/main.py | 111～122 | 登録したレシピをブラウザに渡し、一覧ボタンで表示させるため |
 | your-app/keyword-app/static/app.js | 9～68 | 表示と閉じるの役割を兼ねた表示ボタンにするため |
+| your-app/keyword-app/static/main.py | 111～122 | 登録したレシピをブラウザに渡し、一覧ボタンで表示させるため |
+| your-app/keyword-app/llm.py | 7,9行目を変更 | レシピアプリ用にLLMへの指示を変更した |
 | --- | --- | --- |
 
 
@@ -58,7 +59,9 @@ keyword-app（`your-app/keyword-app/` を書き換えた）。レベル1（→ 2
 - `your-app/keyword-app/static/style.css`
 - `your-app/keyword-app/static/app.js`
 - `your-app/keyword-app/static/main.py`
-- `your-app/RWADME.md`
+- `your-app/keyword-app/static/main.py`
+- `your-app/keyword-app/llm.py`
+- `your-app/vector-app/data/family-recipe.md`
 
 ## 作業のログ
 
@@ -105,3 +108,13 @@ keyword-app（`your-app/keyword-app/` を書き換えた）。レベル1（→ 2
 - `your-app/README.md`に変更したファイル,変更した項目,変更した理由を記述
 
 **レベル2到達**
+
+#### レベル3の作業
+
+#### 2026年12月18日
+
+- レベル3の到達条件を確認
+- レベル3の実装に必要なファイルと変更箇所を確認
+- `session08/design.md` に、1つの質問に対してキーワード検索とベクトル検索を実行し、検索結果をまとめて1つの回答を出力する方針を記載
+- `your-app/vector-app/data/` に `family-recipe.md` を追加
+- `your-app/README.md` を最新版に更新
