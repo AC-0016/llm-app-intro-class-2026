@@ -51,44 +51,57 @@ keyword-app（`your-app/keyword-app/` を書き換えた）。レベル1（→ 2
 何を調べ、どこに入れたか。
 
 ## 作業で使用するファイル
- ・session08/design.md
- ・your-app/keywoed-app/data/session01.md
- ・your-app/RWADME.md
+
+- `session08/design.md`
+- `your-app/keyword-app/data/family-recipe.md`
+- `your-app/keyword-app/static/index.html`
+- `your-app/keyword-app/static/style.css`
+- `your-app/keyword-app/static/app.js`
+- `your-app/keyword-app/static/main.py`
+- `your-app/RWADME.md`
 
 ## 作業のログ
-第9回(2026年12月4日)
- ・制作物の決定→実家の味を再現！レシピ表示app！！
- ・扱うappの決定→keyword-app
- ・session08/exercise/design.mdの編集(完了したので最終提出前に確認を行う予定)
- ・your-app/keywoed-app/data/session01.mdの編集(コメントアウトの追加)
- ・your-app/RWADME.mdの編集(session09から雛形をコピーし使い方の部分まで書き込んだ)
- ・dataに入力するレシピの内容の作成(実際に入力はしていない)
 
-2026年12月8日
- ・資料作成完了
- ・chatGPTに表形式になる.mdに書き換えてもらった
+### 第9回(2026年12月4日)
 
-2026年12月9日
- ・your-app/keyword-app/dataのsession01.mdを削除
- ・your-appkeyword-app//dataに新しくfamily-recipe.mdを追加
- ・your-app/keyword-app/data/family-recipe.mdにレシピ資料を記載
- ・python inti_db.pyで資料を保存した
- ・your-app/static/index.htmlをレシピ用に変更
+- 制作物の決定→実家の味を再現！レシピ表示app！！
+- 扱うappの決定→keyword-app
+- `session08/exercise/design.md`の編集(完了したので最終提出前に確認を行う予定)
+- `your-app/keywoed-app/data/session01.md`の編集(コメントアウトの追加)
+- `your-app/RWADME.md`の編集(session09から雛形をコピーし使い方の部分まで書き込んだ)
+- dataに入力するレシピの内容の作成(実際に入力はしていない)
 
-2026年12月10日
- ・your-app/README.mdに変更したファイル,変更した項目,変更した理由を記述
+### 2026年12月8日
 
-第10回
-2026年12月11日
- ・APIkeyを使用し問題なく動作することを確認→レベル1達成
- ・session08/exercise/design.mdに評価用質問を記載
- ・評価用質問を全て試し、期待通りの回答が出力されることを確認
-よってレベル2に移行する
- ・画面に資料(family-recipe)に保存した料理を一覧で表示する機能を作成することを決定
- ・your-app/keyword-app/static/index.htmlをレシピ一覧ボタン配置版に変更(14,15,16,17行目)
- ・your-app/keyword-app/static/style.cssをレシピ一覧ボタン用フォントとサイズの設定
- ・your-app/keyword-app/static/main.pyをレシピ一覧ボタン用に変更
- ・your-app/keyword-app/static/app.jsをレシピ一覧表示可能に変更
- ・your-app/README.mdに変更したファイル,変更した項目,変更した理由を記述
-登録した資料の一覧を表示可能にしたためレベル2到達
-よって次回レベル3に移行
+- 資料作成完了
+- chatGPTに表形式になる.mdに書き換えてもらった
+
+### 2026年12月9日
+
+- `your-app/keyword-app/data`の`session01.md`を削除
+- `your-app/keyword-app//data`に新しく`family-recipe.md`を追加
+- `your-app/keyword-app/data/family-recipe.md`にレシピ資料を記載
+- `python inti_db.py`で資料を保存した
+- `your-app/static/index.html`をレシピ用に変更
+
+### 2026年12月10日
+
+- `your-app/README.md`に変更したファイル,変更した項目,変更した理由を記述
+
+### 第10回
+
+#### 2026年12月11日
+
+- APIkeyを使用し問題なく動作することを確認→**レベル1達成**
+- `session08/exercise/design.md`に評価用質問を記載
+
+#### レベル2の作業
+
+- 画面に資料(family-recipe)に保存した料理を一覧で表示する機能を作成することを決定
+- `your-app/keyword-app/static/index.html`をレシピ一覧ボタン配置版に変更(14,15,16,17行目)
+- `your-app/keyword-app/static/style.css`をレシピ一覧ボタン用フォントとサイズの設定
+- `your-app/keyword-app/static/main.py`をレシピ一覧ボタン用に変更
+- `your-app/keyword-app/static/app.js`をレシピ一覧表示可能に変更
+- `your-app/README.md`に変更したファイル,変更した項目,変更した理由を記述
+
+**レベル2到達**
